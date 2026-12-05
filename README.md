@@ -167,4 +167,4 @@ License: MIT
 Skywire, Skycoin, Fiber and related names refer to third-party technologies.
 Their mention documents research context only and does not imply official association, endorsement, ownership, adoption, or partnership.
 “The network breathes — and the lab listens.”
-— Sigma-Lab · DeepKang Labs
+— Sigma-Lab · DeepKang Labs.
